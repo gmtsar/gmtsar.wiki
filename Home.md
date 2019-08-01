@@ -86,7 +86,7 @@ tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
 4) Download GMTSAR branch 5.7 via github or subversion in a suitable directory:
 <pre>sudo -i
 cd /usr/local
-git clone --branch 5.7 https://github.com/dsandwell/gmtsar GMTSAR
+git clone --branch 5.7 https://github.com/gmtsar/gmtsar.git GMTSAR
 OR
 svn checkout svn://gmtserver.soest.hawaii.edu/GMTSAR/branches/5.7 GMTSAR
 </pre>
