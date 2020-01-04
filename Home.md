@@ -16,7 +16,7 @@ xcode-select --install
 brew tap dsandwell/homebrew-insar
 brew install gmtsar  </pre>
 
-**Installation of GMT and GMTSAR with Macports** 
+__Installation of GMT and GMTSAR with Macports__ 
 
 1) Install stable version with Macports
 If you need ERS and Envisat orbits them put them in /usr/local/orbits as described in the Homebrew install. 
