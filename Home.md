@@ -1,4 +1,4 @@
-**Installation of GMT and GMTSAR with Homebrew**
+__Installation of GMT and GMTSAR with Homebrew__
 
 1) Download and install orbit files in /usr/local/orbits:
 <pre>
@@ -25,7 +25,7 @@ If you need ERS and Envisat orbits them put them in /usr/local/orbits as describ
 sudo port install gmtsar
 </pre>
 
-**Installation of GMT and GMTSAR with package managers and GITHUB **
+__Installation of GMT and GMTSAR with package managers and GITHUB__
 
 1) Install GMT first with *all* optional libraries (GDAL and PCRE, plus FFTW3 and LAPACK for Linux).
 * Linux: Depending on your OS version a GMT package may exist (see below). 
