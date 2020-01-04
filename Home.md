@@ -10,21 +10,22 @@ cd orbits
 tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
 </pre>
 
-2) Install stable version 5.7 with Homebrew
+2) Install stable version 5.8 with Homebrew
  <pre>
 xcode-select --install
 brew tap dsandwell/homebrew-insar
 brew install gmtsar  </pre>
 
-**Installation of GMT v5 and GMTSAR v5.7 with Macports** 
+**Installation of GMT and GMTSAR with Macports** 
 
-1) Install stable version 5.7 with Macports 
+1) Install stable version 5.7 with Macports
+If you need ERS and Envisat orbits them put them in /usr/local/orbits as described in the Homebrew install. 
 (make sure XCODE is installed)
 <pre>
 sudo port install gmtsar
 </pre>
 
-**Installation of GMT and GMTSAR with package managers and github or subversion control**
+**Installation of GMT and GMTSAR with package managers and GITHUB **
 
 1) Install GMT first with *all* optional libraries (GDAL and PCRE, plus FFTW3 and LAPACK for Linux).
 * Linux: Depending on your OS version a GMT package may exist (see below). 
@@ -83,12 +84,13 @@ cd orbits
 tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
 </pre>
 
-4) Download GMTSAR branch 5.7 via github or subversion in a suitable directory:
+4) Download GMTSAR GITHUB suitable directory:
 <pre>sudo -i
 cd /usr/local
-git clone --branch 5.7 https://github.com/gmtsar/gmtsar.git GMTSAR
-OR
-svn checkout svn://gmtserver.soest.hawaii.edu/GMTSAR/branches/5.7 GMTSAR
+git clone --branch 5.8 https://github.com/gmtsar/gmtsar GMTSAR
+or
+checkout the master version for more new but not stable features. 
+git clone https://github.com/gmtsar/gmtsar GMTSAR
 </pre>
 
 5) Make and install GMTSAR (change the orbits directory if different):
