@@ -28,7 +28,6 @@ sudo port install gmtsar
 __Installation of GMT and GMTSAR with package managers and GITHUB__
 
 1) Install GMT first with *all* optional libraries (GDAL and PCRE, plus FFTW3 and LAPACK for Linux).
-* Linux: Depending on your OS version a GMT package may exist (see below). 
 
 * OS X (Macports):
 <pre>
