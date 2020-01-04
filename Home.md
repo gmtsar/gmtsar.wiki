@@ -18,7 +18,7 @@ brew install gmtsar  </pre>
 
 **Installation of GMT and GMTSAR with Macports** 
 
-1) Install stable version 5.7 with Macports
+1) Install stable version with Macports
 If you need ERS and Envisat orbits them put them in /usr/local/orbits as described in the Homebrew install. 
 (make sure XCODE is installed)
 <pre>
