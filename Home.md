@@ -16,33 +16,9 @@ xcode-select --install
 brew tap dsandwell/homebrew-insar
 brew install gmtsar  </pre>
 
-__Installation of GMT and GMTSAR with Macports__ 
-
-1) Install stable version with Macports
-If you need ERS and Envisat orbits them put them in /usr/local/orbits as described in the Homebrew install. 
-(make sure XCODE is installed)
-<pre>
-sudo port install gmtsar
-</pre>
-
 __Installation of GMT and GMTSAR with package managers and GITHUB__
 
-1) Install GMT first with *all* optional libraries (GDAL and PCRE, plus FFTW3 and LAPACK for Linux).
-
-* OS X (Macports):
-<pre>
-sudo port install gdal +curl +geos +hdf5 +netcdf +tiff
-sudo port install gmt5
-sudo port install autoconf
-</pre>
-* OS X (Fink):
-<pre>
-sudo fink install libtiff5
-sudo fink install szip
-sudo fink install gmt5
-</pre>
-
-2) Install extra libraries.  Note that depending on your OS version the actual version numbers in some of the packages below _may_ differ):
+1) Install extra libraries.  Note that depending on your OS version the actual version numbers in some of the packages below _may_ differ):
 * Ubuntu 14.04 LTS:
 <pre>
 sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev
@@ -73,7 +49,7 @@ sudo yum install csh subversion autoconf  gcc-c++libtiff-devel hdf5-devel
 sudo yum install gmt
 </pre>
 
-3) Download and install orbit files and place in suitable directory (e.g., /usr/local/orbits):
+2) Download and install orbit files and place in suitable directory (e.g., /usr/local/orbits):
 <pre>
 http://topex.ucsd.edu/gmtsar/tar/ORBITS.tar
 sudo -i
@@ -83,7 +59,7 @@ cd orbits
 tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
 </pre>
 
-4) Download GMTSAR GITHUB suitable directory:
+3) Download GMTSAR GITHUB suitable directory:
 <pre>sudo -i
 cd /usr/local
 git clone --branch 5.8 https://github.com/gmtsar/gmtsar GMTSAR
@@ -92,7 +68,7 @@ checkout the master version for more new but not stable features.
 git clone https://github.com/gmtsar/gmtsar GMTSAR
 </pre>
 
-5) Make and install GMTSAR (change the orbits directory if different):
+4) Make and install GMTSAR (change the orbits directory if different):
 <pre>
 cd GMTSAR
 autoconf
@@ -101,7 +77,7 @@ make
 make install
 
 </pre>
-6) Add the executables to your path (for csh or tcsh):
+5) Add the executables to your path (for csh or tcsh):
 <pre>
 cd ~
 #
