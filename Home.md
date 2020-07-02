@@ -66,7 +66,7 @@ git clone --branch 6.0 https://github.com/gmtsar/gmtsar GMTSAR
 or
 checkout the master version for more new but not stable features. 
 git clone https://github.com/gmtsar/gmtsar GMTSAR
-or for UBUNTU 16 use V5.8
+or for UBUNTU 14, 16 use V5.8
 git clone --branch 5.8 https://github.com/gmtsar/gmtsar GMTSAR
 </pre>
 
