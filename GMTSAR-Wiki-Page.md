@@ -39,12 +39,12 @@ sudo apt-get install gmt
 </pre>
 * CentOS 7:
 <pre>
-sudo yum install svn autoconf gcc-c++ libtiff-devel libhdf5-devel
+sudo yum install svn autoconf gcc-c++ libtiff-devel hdf5-devel
 sudo yum install gmt
 </pre>
 * Fedora 23:
 <pre>
-sudo yum install csh subversion autoconf  gcc-c++libtiff-devel hdf5-devel
+sudo yum install csh subversion autoconf  gcc-c++ libtiff-devel hdf5-devel
 (need fftw-developer for faster execution.)
 sudo yum install gmt
 </pre>
