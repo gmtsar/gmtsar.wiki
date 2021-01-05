@@ -27,14 +27,14 @@ sudo apt-get install gfortran
 sudo apt-get install g++
 Install GMT from source since no GMT version >= 5 in 14.04.
 </pre>
-* Ubuntu 16.06 LTS:
+* Ubuntu 16.06 LTS/20.0:
 <pre>
 sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev
 sudo apt-get install liblapack-dev
 sudo apt-get install gfortran
 sudo apt-get install g++
 sudo apt-get install libgmt-dev
-sudo apt-get install gmt gmt-dcw gmt-gshhg
+sudo apt-get install gmt gmt-dcw gmt-gshhg (16.0 LTS)
 sudo apt-get install gmt
 </pre>
 * CentOS 7:
