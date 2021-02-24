@@ -18,3 +18,5 @@ Put the compiled `sbas_parallel` code to GMTSAR/bin
 setenv OMP_NUM_THREADS 10
 sbas_parallel intf_test.tab scene_test.tab 86 86 533 492 -range 875000 -incidence 40 -wavelength 0.0554658
 </pre>
+
+5) The code only paralleled the part that computes time-series. 
