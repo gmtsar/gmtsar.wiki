@@ -1,1 +1,97 @@
-Welcome to the gmtsar wiki!
+__Installation of GMT and GMTSAR with Homebrew__
+
+1) Download and install orbit files in /usr/local/orbits:
+<pre>
+http://topex.ucsd.edu/gmtsar/tar/ORBITS.tar
+sudo -i
+cd /usr/local
+mkdir orbits
+cd orbits
+tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
+</pre>
+
+2) Install stable version 6.0 with Homebrew
+ <pre>
+xcode-select --install
+brew tap dsandwell/homebrew-insar
+brew install gmtsar  </pre>
+
+__Installation of GMT and GMTSAR with package managers and GITHUB__
+
+1) Install extra libraries.  Note that depending on your OS version the actual version numbers in some of the packages below _may_ differ):
+* Ubuntu 14.04 LTS:
+<pre>
+sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev
+sudo apt-get install liblapack-dev
+sudo apt-get install gfortran
+sudo apt-get install g++
+Install GMT from source since no GMT version >= 5 in 14.04.
+</pre>
+* Ubuntu 16.06 LTS/20.0:
+<pre>
+sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev
+sudo apt-get install liblapack-dev
+sudo apt-get install gfortran
+sudo apt-get install g++
+sudo apt-get install libgmt-dev
+sudo apt-get install gmt gmt-dcw gmt-gshhg (16.0 LTS)
+sudo apt-get install gmt
+</pre>
+* CentOS 7:
+<pre>
+sudo yum install svn autoconf gcc-c++ libtiff-devel hdf5-devel
+sudo yum install gmt
+</pre>
+* Fedora 23:
+<pre>
+sudo yum install csh subversion autoconf  gcc-c++ libtiff-devel hdf5-devel
+(need fftw-developer for faster execution.)
+sudo yum install gmt
+</pre>
+
+2) Download and install orbit files and place in suitable directory (e.g., /usr/local/orbits):
+<pre>
+http://topex.ucsd.edu/gmtsar/tar/ORBITS.tar
+sudo -i
+cd /usr/local
+mkdir orbits
+cd orbits
+tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
+</pre>
+
+3) Download GMTSAR GITHUB suitable directory:
+<pre>sudo -i
+cd /usr/local
+git clone --branch 6.0 https://github.com/gmtsar/gmtsar GMTSAR
+or
+checkout the master version for more new but not stable features. 
+git clone https://github.com/gmtsar/gmtsar GMTSAR
+or for UBUNTU 14, 16 use V5.8
+git clone --branch 5.8 https://github.com/gmtsar/gmtsar GMTSAR
+</pre>
+
+4) Make and install GMTSAR (change the orbits directory if different):
+<pre>
+cd GMTSAR
+autoconf
+./configure --with-orbits-dir=/usr/local/orbits
+make
+make install
+
+</pre>
+5) Add the executables to your path (for csh or tcsh):
+<pre>
+cd ~
+#
+#   edit your .tcshrc file and add the following lines
+#
+        setenv GMTSAR /usr/local/GMTSAR
+        setenv PATH $GMTSAR/bin:"$PATH"
+</pre>
+or
+<pre>
+cd ~
+#  edit your .bashrc file and add the following lines
+        export GMTSAR=/usr/local/GMTSAR
+        export PATH=$GMTSAR/bin:"$PATH"
+</pre>
