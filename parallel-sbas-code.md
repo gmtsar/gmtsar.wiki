@@ -6,11 +6,13 @@ __Parallel sbas code with OpenMP__
 brew install gcc
 </pre>
 and you'll find `gcc-10` in your Cellar/gcc/$version/bin
+
 3) figure out the dependencies of `sbas` code, when you run `make install` in GMTSAR/gmtsar, e.g. for my laptop, to compile the code, I need to use
 <pre>
 /usr/local/Cellar/gcc/10.2.0/bin/gcc-10 -fopenmp -w sbas_parallel.c -I/usr/local/include/gmt -I/usr/local/GMTSAR/gmtsar -I/usr/local/include -L/usr/local/GMTSAR/gmtsar -lgmtsar -L/usr/local/lib -lgmt -framework Accelerate -L/usr/local/lib -ltiff -lm -o sbas_parallel
 </pre>
 Put the compiled `sbas_parallel` code to GMTSAR/bin
+
 4) to run the sbas_parallel code, one need to export/setenv the number of threads to be used, e.g.
 <pre>
 setenv OMP_NUM_THREADS 10
