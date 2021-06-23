@@ -95,3 +95,15 @@ cd ~
         export GMTSAR=/usr/local/GMTSAR
         export PATH=$GMTSAR/bin:"$PATH"
 </pre>
+
+__Installing Ubuntu Virtual Machine__
+1) Download VirtualBox or VMware, or any virtual machine that could load the .ova format (1.0).
+2) Download the Ubuntu VM that has GMTSAR and all dependencies (including GMT) installed. http://topex.ucsd.edu/gmtsar/tar/Ubuntu20.0_GMTSAR6.1.ova
+3) Load the VM into your VirtualBox or VMware, and start the system.
+4) Open a terminal and type `esarp`, you should see the following message popping out.
+```
+esarp [GMTSAR] - Produce SAR processed image
+Usage: esarp filein.PRM fileout.SLC [R4]
+```
+5) The current system has 8GB RAM and 50GB disk space allocated. To acquire more, use your VirtualBox/VMware settings to allocate more or extend disks with shared folders or external disks.
+
