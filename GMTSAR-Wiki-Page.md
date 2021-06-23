@@ -96,7 +96,7 @@ cd ~
         export PATH=$GMTSAR/bin:"$PATH"
 </pre>
 
-__Installing Ubuntu Virtual Machine__
+__Installing Ubuntu virtual machine with GMTSAR pre-installed__
 1) Download VirtualBox or VMware, or any virtual machine that could load the .ova format (1.0).
 2) Download the Ubuntu VM that has GMTSAR and all dependencies (including GMT) installed. http://topex.ucsd.edu/gmtsar/tar/Ubuntu20.0_GMTSAR6.1.ova
 3) Load the VM into your VirtualBox or VMware, and start the system.
