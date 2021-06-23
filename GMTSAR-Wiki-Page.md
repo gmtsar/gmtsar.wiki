@@ -10,7 +10,7 @@ cd orbits
 tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
 </pre>
 
-2) Install stable version 6.0 with Homebrew
+2) Install stable version 6.1 with Homebrew
  <pre>
 xcode-select --install
 brew tap dsandwell/homebrew-insar
@@ -62,7 +62,7 @@ tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
 3) Download GMTSAR GITHUB suitable directory:
 <pre>sudo -i
 cd /usr/local
-git clone --branch 6.0 https://github.com/gmtsar/gmtsar GMTSAR
+git clone --branch 6.1 https://github.com/gmtsar/gmtsar GMTSAR
 or
 checkout the master version for more new but not stable features. 
 git clone https://github.com/gmtsar/gmtsar GMTSAR
