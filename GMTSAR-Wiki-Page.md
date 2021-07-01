@@ -14,6 +14,7 @@ tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
  <pre>
 xcode-select --install
 brew tap dsandwell/homebrew-insar
+brew install wget
 brew install gmtsar  </pre>
 
 __Installation of GMT and GMTSAR with package managers and GITHUB__
@@ -21,7 +22,7 @@ __Installation of GMT and GMTSAR with package managers and GITHUB__
 1) Install extra libraries.  Note that depending on your OS version the actual version numbers in some of the packages below _may_ differ):
 * Ubuntu 14.04 LTS:
 <pre>
-sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev
+sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev wget
 sudo apt-get install liblapack-dev
 sudo apt-get install gfortran
 sudo apt-get install g++
@@ -29,22 +30,32 @@ Install GMT from source since no GMT version >= 5 in 14.04.
 </pre>
 * Ubuntu 16.06 LTS/20.0:
 <pre>
-sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev
+sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev wget
 sudo apt-get install liblapack-dev
 sudo apt-get install gfortran
 sudo apt-get install g++
 sudo apt-get install libgmt-dev
-sudo apt-get install gmt gmt-dcw gmt-gshhg (16.0 LTS)
+sudo apt-get install gmt-dcw gmt-gshhg (16.0 LTS)
 sudo apt-get install gmt
+</pre>
+* Ubuntu 20.0:
+<pre>
+sudo apt install csh subversion autoconf libtiff5-dev libhdf5-dev wget
+sudo apt install liblapack-dev
+sudo apt install gfortran
+sudo apt install g++
+sudo apt install libgmt-dev
+sudo apt install gmt-dcw gmt-gshhg
+sudo apt install gmt
 </pre>
 * CentOS 7:
 <pre>
-sudo yum install svn autoconf gcc-c++ libtiff-devel hdf5-devel
+sudo yum install svn autoconf gcc-c++ libtiff-devel hdf5-devel wget
 sudo yum install gmt
 </pre>
 * Fedora 23:
 <pre>
-sudo yum install csh subversion autoconf  gcc-c++ libtiff-devel hdf5-devel
+sudo yum install csh subversion autoconf  gcc-c++ libtiff-devel hdf5-devel wget
 (need fftw-developer for faster execution.)
 sudo yum install gmt
 </pre>
