@@ -60,7 +60,8 @@ sudo yum install csh subversion autoconf  gcc-c++ libtiff-devel hdf5-devel wget
 sudo yum install gmt
 </pre>
 
-2) Download and install orbit files and place in suitable directory (e.g., /usr/local/orbits):
+2) If you need to process ERS or ENVISAT data (1992-2011), download and install orbit files and place in suitable directory 
+(e.g., /usr/local/orbits, and specify this path in step 4 with configure):
 <pre>
 http://topex.ucsd.edu/gmtsar/tar/ORBITS.tar
 sudo -i
