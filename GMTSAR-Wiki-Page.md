@@ -80,6 +80,9 @@ checkout the master version for more new but not stable features.
 git clone https://github.com/gmtsar/gmtsar GMTSAR
 or for UBUNTU 14, 16 where only gmt5 is available, use V5.8
 git clone --branch 5.8 https://github.com/gmtsar/gmtsar GMTSAR
+make youself the owner of this directory
+chown -R dsandwell GMTSAR
+exit
 </pre>
 
 4) Make and install GMTSAR (change the orbits directory if different):
