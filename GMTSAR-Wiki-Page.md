@@ -89,6 +89,7 @@ exit
 <pre>
 cd GMTSAR
 autoconf
+autoupdate
 ./configure --with-orbits-dir=/usr/local/orbits
 make
 make install
