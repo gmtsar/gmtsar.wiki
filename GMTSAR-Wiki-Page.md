@@ -113,6 +113,35 @@ cd ~
         export GMTSAR=/usr/local/GMTSAR
         export PATH=$GMTSAR/bin:"$PATH"
 </pre>
+6) Test your installation. Open a new terminal window and run the following commands. Expected outputs are
+<pre>
+% esarp
+esarp [GMTSAR] - Produce SAR processed image
+
+Usage: esarp filein.PRM fileout.SLC [R4]
+
+% phasediff
+phasediff [GMTSAR] - Compute phase difference of two images
+
+Usage: phasediff ref.PRM rep.PRM [-topo topo_ra.grd] [-model modelphase.grd]
+ (topo_ra and model in GMT grd format
+
+% p2p_processing.csh
+
+Usage: p2p_processing.csh SAT master_image aligned_image [configuration_file] 
+
+Example: p2p_processing.csh ALOS IMG-HH-ALPSRP055750660-H1.0__A IMG-HH-ALPSRP049040660-H1.0__A [config.alos.txt]
+
+    Put the data and orbit files in the raw folder, put DEM in the topo folder
+    The SAT needs to be specified, choices with in ERS, ENVI, ALOS, ALOS_SLC, ALOS2, ALOS2_SCAN
+    S1_STRIP, S1_TOPS, ENVI_SLC, CSK_RAW, CSK_SLC, TSX, RS2, GF3
+
+    Make sure the files from the same date have the same stem, e.g. aaaa.tif aaaa.xml aaaa.cos aaaa.EOF, etc
+
+    If the configuration file is left blank, the program will generate one 
+    with default parameters 
+
+</pre>
 
 __Installing Ubuntu virtual machine with GMTSAR pre-installed__
 1) Download VirtualBox or VMware, or any virtual machine that could load the .ova format (1.0).
