@@ -28,7 +28,7 @@ sudo apt-get install gfortran
 sudo apt-get install g++
 Install GMT from source since no GMT version >= 5 in 14.04.
 </pre>
-* Ubuntu 16.06 LTS/20.0:
+* Ubuntu 16.06 LTS:
 <pre>
 sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev wget
 sudo apt-get install liblapack-dev
@@ -38,7 +38,7 @@ sudo apt-get install libgmt-dev
 sudo apt-get install gmt-dcw gmt-gshhg (16.0 LTS)
 sudo apt-get install gmt
 </pre>
-* Ubuntu 20.0:
+* Ubuntu 20.04 LTS or later:
 <pre>
 sudo apt install csh subversion autoconf libtiff5-dev libhdf5-dev wget
 sudo apt install liblapack-dev
@@ -93,9 +93,11 @@ cd GMTSAR
 autoconf
 autoupdate
 ./configure --with-orbits-dir=/usr/local/orbits
+</pre>
+For Ubuntu 21.04 or later, edit config.mk and add `-z muldefs` to your `CFLAGS` and `LDFLAGS`. Then run  
+<pre>
 make
 make install
-
 </pre>
 5) Add the executables to your path (for csh or tcsh):
 <pre>
