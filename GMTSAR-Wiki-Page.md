@@ -74,7 +74,7 @@ tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
 3) Download GMTSAR GITHUB suitable directory:
 <pre>sudo -i
 cd /usr/local
-git clone --branch 6.2 https://github.com/gmtsar/gmtsar GMTSAR
+git clone --branch 6.3 https://github.com/gmtsar/gmtsar GMTSAR
 #   or
 #   checkout the master version for more new but not stable features. 
 git clone https://github.com/gmtsar/gmtsar GMTSAR
