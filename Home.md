@@ -1,1 +1,1 @@
-[[WikiPage](https://github.com/gmtsar/gmtsar/wiki/GMTSAR-Wiki-Page)]
+[[GMTSAR Wiki Page](https://github.com/gmtsar/gmtsar/wiki/GMTSAR-Wiki-Page)]
