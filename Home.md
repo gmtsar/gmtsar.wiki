@@ -40,13 +40,13 @@ sudo apt-get install gmt
 </pre>
 * Ubuntu 20.04 LTS or later:
 <pre>
-sudo apt install csh subversion autoconf libtiff5-dev libhdf5-dev wget
-sudo apt install liblapack-dev
-sudo apt install gfortran
-sudo apt install g++
-sudo apt install libgmt-dev
-sudo apt install gmt-dcw gmt-gshhg
-sudo apt install gmt
+sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev wget
+sudo apt-get install liblapack-dev
+sudo apt-get install gfortran
+sudo apt-get install g++
+sudo apt-get install libgmt-dev
+sudo apt-get install gmt-dcw gmt-gshhg
+sudo apt-get install gmt
 </pre>
 * CentOS 7:
 <pre>
