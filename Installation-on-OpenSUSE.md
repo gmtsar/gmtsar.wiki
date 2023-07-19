@@ -3,7 +3,7 @@ By Sreeram Radhakrishnan [https://github.com/sreeram-radhakrishnan]
 First install gmt-6.3. Before that we need extra packages and libraries. There will be two options in SuSe whether to install them with Yast2 or zypper.
 
 Dependencies:
-Cmake, gcc, gcc-devel, glib-devel, cmake, libstdc++-devel, libstdc++6-devel-gcc, glibc-devel, Magick, ffmpeg, Geos, Gdal, GraphicsMagick, netcdf, netcdf-devel, etc ... we probably need others like Openmpi, Blas. try to install their devel versions.
+cmake, gcc, gcc-devel, glib-devel, cmake, libstdc++-devel, libstdc++6-devel-gcc, glibc-devel, magick, ffmpeg, geos, gdal, GraphicsMagick, netcdf, netcdf-devel, etc ... we probably need others like Openmpi, Blas. try to install their devel versions.
 
 Installation of GMT at `/usr/local`
 ```
