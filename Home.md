@@ -155,4 +155,4 @@ esarp [GMTSAR] - Produce SAR processed image
 Usage: esarp filein.PRM fileout.SLC [R4]
 ```
 5) The current system has 8GB RAM and 50GB disk space allocated. To acquire more, use your VirtualBox/VMware settings to allocate more or extend disks with shared folders or external disks. 
-
+6) To update the version of GMTSAR in the virtual machine, you may run `git pull`, `git switch 6.5`, `make spotless`, then start from step 4) above to re-compile the code.
