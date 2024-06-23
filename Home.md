@@ -10,7 +10,7 @@ cd orbits
 tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
 </pre>
 
-2) Install stable version 6.4 with Homebrew (now working with M1 Mac)
+2) Install stable version 6.5 with Homebrew (now working with M1 Mac)
  <pre>
 xcode-select --install
 brew tap dsandwell/homebrew-insar
