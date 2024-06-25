@@ -20,14 +20,7 @@ brew install gmtsar  </pre>
 __Installation of GMT and GMTSAR with package managers and GITHUB__
 
 1) Install extra libraries.  Note that depending on your OS version the actual version numbers in some of the packages below _may_ differ). The libraries below may require other libraries; use `sudo apt[-get] install -y` to automatically select `yes`.
-* Ubuntu 14.04 LTS:
-<pre>
-sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev wget
-sudo apt-get install liblapack-dev
-sudo apt-get install gfortran
-sudo apt-get install g++
-Install GMT from source since no GMT version >= 5 in 14.04.
-</pre>
+
 * Ubuntu 16.06 LTS:
 <pre>
 sudo apt-get install csh subversion autoconf libtiff5-dev libhdf5-dev wget
