@@ -14,7 +14,7 @@ Now you have a new package manager, you could install `GMT` and some other depen
 
 Then you could download `GMTSAR` from Github and compile it
 
-4) Follow the WikiPage (https://github.com/gmtsar/gmtsar/wiki/GMTSAR-Wiki-Page) step 2 and 3. Note that your ./configure may fail because of the really old c-compliers. You could fix that by setting your complier to the newly installed `gcc-??` from `Homebrew`, with `setenv CC gcc-??` and `setenv GCC gcc-??` or for bash `export GCC=gcc-??` and `export CC=gcc-??`. 
+4) Follow the WikiPage (https://github.com/gmtsar/gmtsar/wiki/GMTSAR-Wiki-Page) step 2 and 3. Note that your ./configure may fail because of the really old c-compliers. You could fix that by setting your complier to the newly installed `gcc-??` from `Homebrew`, with `setenv CC gcc-??` and `setenv GCC gcc-??` or for bash `export GCC=gcc-??` and `export CC=gcc-??`. Some newer versions of gcc could be picky on multiple definitions so in order to pass the compilation, you may need to add `-z muldefs` to your `CFLAGS` and `LDFLAGS`.
 
 5) Once you have a config.mk (configured or copied from somewhere else), you'll need to manually check whether the located libraries are indeed the one you want to use. e.g., the default tiff lib on my system are at 
 ```
@@ -28,7 +28,7 @@ However, when I run `$ locate libtiff | grep linuxbrew | grep tiffio.h` it tells
 ```
 So you could manually change that. At the very end I attached a config.mk file I used for my own CentOS installation.
 
-6) Once you figured out all the libraries and libs, when you compile it still may complain that your `ld` could not find its right `GLIBC`. But clearly you've installed them with `Homebrew`. I am not sure why, but you can find the libs and include files from your Cellar (in your Homebrew installation directory), and mv them to the lib and include directories under your Homebrew installation directoreis and mv the corresponding executables to the bin directories.
+6) Once you figured out all the libraries and libs, when you compile it still may complain that your `ld` could not find its right `GLIBC`. But clearly you've installed them with `Homebrew`. I am not sure why, but you can find the libs and include files from your Cellar (in your Homebrew installation directory), and mv them to the lib and include directories under your Homebrew installation directoreis and mv the corresponding executables to the bin directories. You may also want to do the same for your `ld` from `binutils` if the version is too old. 
 
 7) Finally, hit `make` and `make install`, and your `GMTSAR` is ready to go and you should be able to install lots of newer libraries with `Homebrew`.
 
