@@ -49,7 +49,7 @@ sudo yum install gmt
 * RHEL 9:
 <pre>
 sudo dnf install svn autoconf gcc-c++ libtiff-devel hdf5-devel wget git 
-sudo dnf install gmt
+sudo dnf install GMT-devel.x86_64
 </pre>
 * Fedora 23:
 <pre>
