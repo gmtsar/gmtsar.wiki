@@ -46,6 +46,11 @@ sudo apt-get install gmt
 sudo yum install svn autoconf gcc-c++ libtiff-devel hdf5-devel wget
 sudo yum install gmt
 </pre>
+* RHEL 9:
+<pre>
+sudo dnf install svn autoconf gcc-c++ libtiff-devel hdf5-devel wget git 
+sudo dnf install gmt
+</pre>
 * Fedora 23:
 <pre>
 sudo yum install csh subversion autoconf  gcc-c++ libtiff-devel hdf5-devel wget
