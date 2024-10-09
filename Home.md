@@ -92,7 +92,7 @@ autoconf
 autoupdate
 ./configure --with-orbits-dir=/usr/local/orbits
 </pre>
-For Ubuntu 21.04 or later and RHEL 9, edit config.mk and add `-z muldefs` to your `CFLAGS` and `LDFLAGS`. For RHEL 9 also add -Wl,--copy-dt-needed-entries to the `LDFLAGS` Then run  
+For Ubuntu 21.04 or later and RHEL 9, use `./configure --with-orbits-dir=/tmp CFLAGS='-z muldefs' LDFLAGS='-z muldefs'` instead. Then continue to run 
 <pre>
 make
 make install
