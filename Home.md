@@ -19,7 +19,7 @@ brew install gmtsar  </pre>
 
 3) Install dependencies with Homebrew and the build from source. 
 Follow the steps here to install GMT (https://docs.generic-mapping-tools.org/dev/install.html#install-via-homebrew)
-Then download confiure and build GMTSAR from source, some of the dependencies are 
+Then download configure and build GMTSAR from source, some of the dependencies are 
 <pre>
 brew install cmake ninja curl netcdf
 brew install ghostscript gdal geos pcre2 glib fftw
