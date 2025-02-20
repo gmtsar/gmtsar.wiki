@@ -17,6 +17,14 @@ brew tap dsandwell/homebrew-insar
 brew install wget
 brew install gmtsar  </pre>
 
+3) Install dependencies with Homebrew and the build from source
+follow the steps here to install GMT (https://docs.generic-mapping-tools.org/dev/install.html#install-via-homebrew)
+Then download confiure and build GMTSAR from source, some of the dependencies are 
+<pre>
+brew install cmake ninja curl netcdf
+brew install ghostscript gdal geos pcre2 glib fftw
+brew install graphicsmagick ffmpeg (optional)</pre>
+
 __Installation of GMT and GMTSAR with package managers and GITHUB__
 
 1) Install extra libraries.  Note that depending on your OS version the actual version numbers in some of the packages below _may_ differ). The libraries below may require other libraries; use `sudo apt[-get] install -y` to automatically select `yes`.
