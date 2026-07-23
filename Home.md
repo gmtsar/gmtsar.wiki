@@ -15,6 +15,7 @@ tar -xvf ~/Downloads/ORBITS.tar # (need full path to ORBITS.tar)
 xcode-select --install
 brew tap dsandwell/homebrew-insar
 brew install wget
+brew install ghostscript
 brew install gmtsar  </pre>
 
 3) If you wish to build from source, install dependencies with Homebrew first. 
