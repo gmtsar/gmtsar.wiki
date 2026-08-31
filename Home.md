@@ -1,4 +1,5 @@
 __Funding__
+
 This research was supported by NASA Earth Surface and Interior Program, the National Science Foundation CSSI Program Grant Nos. 2209807 and 2209808, July 2022 – June 2026., ConocoPhillips, Scripps Institution of Oceanography, and San Diego State University.
 
 __Installation of GMT and GMTSAR with Homebrew__
